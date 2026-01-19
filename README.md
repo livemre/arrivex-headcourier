@@ -1,7 +1,7 @@
-# Arrivex Bas Kurye Android APK
+# Arrivex Kurye Yöneticisi Android APK
 
-Bas Kurye uygulamasinin APK dosyalari.
+Kurye yöneticisi uygulamasının APK dosyaları.
 
-## Indirme
+## İndirme
 
-[Releases](../../releases) sayfasindan en guncel versiyonu indirebilirsiniz.
+[Releases](../../releases) sayfasından en güncel versiyonu indirebilirsiniz.
